@@ -107,6 +107,34 @@ tr.it td:first-child{color:var(--muted);white-space:nowrap}
  .bar div{padding:6px;font-size:14px}.bar .s2 span,.bar .s3 span{display:none}
 }
 @media print{.nav,.search{display:none}}
+
+.tl{white-space:nowrap}
+.bar div span{white-space:nowrap}
+td,th{overflow-wrap:break-word}
+@media(max-width:600px){
+ .stack,.stack tbody,.stack tfoot{display:block;width:100%}
+ .stack tr,.stack tfoot tr{display:grid;grid-template-columns:minmax(0,1fr)}
+ .stack td{white-space:normal}
+ .stack td>*{min-width:0}
+ .stack tfoot tr{display:grid!important}.stack tfoot td{border:0;font-size:15px}.stack tfoot td.tl{font-size:18px;text-align:left}.stack tfoot td:empty{display:none}
+ .tiles{gap:8px}.tile{padding:10px}.tile .v{font-size:clamp(22px,7vw,30px)}.tile .k{font-size:9.5px;letter-spacing:.05em}
+ .bar .s2 span,.bar .s3 span{display:inline}
+ .bar div{font-size:13px;padding:5px}
+ h2{font-size:30px}
+ .lead{font-size:16px}
+}
+@media(max-width:380px){.tiles{grid-template-columns:minmax(0,1fr)}}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24em),1fr));column-gap:36px}
+.steps li:last-child{border-bottom:0;grid-column:1/-1}
+@media(max-width:600px){
+ .stack tr.day{display:flex!important;justify-content:space-between;align-items:baseline;background:var(--ink)}
+ .stack tr.day td{background:none}
+ .stack tr.it{display:flex!important;justify-content:space-between;align-items:baseline;gap:14px}
+ .stack tr.it td{display:block;padding:0}
+ .stack tr.it td::before{content:none}
+ .stack tr.it td:nth-child(2){text-align:left;flex:1}
+}
 </style>
 </head>
 <body>
@@ -122,8 +150,8 @@ tr.it td:first-child{color:var(--muted);white-space:nowrap}
 
 <div class="bar" role="img" aria-label="Reparto de los 24,7 millones: 38% gastado, 6% de Carlos pendiente de legalizar, 10% ofrendas previstas y 46% reserva para New Breath">
  <div class="s1" style="flex:38.31">Gastado 38%</div>
- <div class="s2" style="flex:6.07"><span>Carlos 6%</span></div>
- <div class="s3" style="flex:10.12"><span>Ofrendas 10%</span></div>
+ <div class="s2" style="flex:6.07"><span>6%</span></div>
+ <div class="s3" style="flex:10.12"><span>10%</span></div>
  <div class="s4" style="flex:45.49">Reserva NB 46%</div>
 </div>
 <div class="tiles">
@@ -135,7 +163,7 @@ tr.it td:first-child{color:var(--muted);white-space:nowrap}
 </div>
 </header>
 
-<nav class="nav" aria-label="Secciones"><a href="#cuentas">Cuentas por persona</a><a href="#disponible">Dónde está el dinero</a><a href="#resultado">Resultado final</a><a href="#categorias">En qué se gastó</a><a href="#facturas">Facturas</a><a href="#otros">Iván, Pipe, Manuela y Carlos</a><a href="#pendientes">Pendientes</a></nav>
+<nav class="nav" aria-label="Secciones"><a href="#cuentas">Cuentas por persona</a><a href="#movimientos">Movimientos por hacer</a><a href="#resultado">Resultado final</a><a href="#categorias">En qué se gastó</a><a href="#facturas">Facturas</a><a href="#otros">Iván, Pipe, Manuela y Carlos</a><a href="#pendientes">Pendientes</a></nav>
 
 <section class="band" id="cuentas">
 <div class="wrap">
@@ -149,36 +177,20 @@ tr.it td:first-child{color:var(--muted);white-space:nowrap}
 <tr><td data-l="Cuenta"><b>Iván</b></td><td data-l="Recibió de NB" class="n">$5.300.000</td><td data-l="Traspasos" class="n neg">−$200.000</td><td data-l="Gastó" class="n">$1.560.000</td><td data-l="Saldo" class="n">$3.540.000</td><td data-l="Destino">Lo devuelve a NB</td></tr>
 <tr><td data-l="Cuenta"><b>Pipe</b></td><td data-l="Recibió de NB" class="n">$2.750.000</td><td data-l="Traspasos" class="n">—</td><td data-l="Gastó" class="n">$353.000</td><td data-l="Saldo" class="n">$2.397.000</td><td data-l="Destino">Lo devuelve a NB</td></tr>
 <tr><td data-l="Cuenta"><b>Manuela</b></td><td data-l="Recibió de NB" class="n">$841.000</td><td data-l="Traspasos" class="n">—</td><td data-l="Gastó" class="n">$841.000</td><td data-l="Saldo" class="n">$0</td><td data-l="Destino">Cerrada</td></tr>
-<tr><td data-l="Cuenta"><b>Carlos</b> (misionero)</td><td data-l="Recibió de NB" class="n">$2.000.000</td><td data-l="Traspasos" class="n">—</td><td data-l="Gastó" class="n">$500.000 <span class="pend">+ buses</span></td><td data-l="Saldo" class="n pend">pendiente</td><td data-l="Destino">Ofrenda a las señoras de la cocina ya entregada. Los buses ($1.500.000) los legaliza mañana</td></tr>
+<tr><td data-l="Cuenta"><span><b>Carlos</b> (misionero)</span></td><td data-l="Recibió de NB" class="n">$2.000.000</td><td data-l="Traspasos" class="n">—</td><td data-l="Gastó" class="n"><span>$500.000 <span class="pend">+ buses</span></span></td><td data-l="Saldo" class="n pend">pendiente</td><td data-l="Destino">Ofrenda a las señoras de la cocina ya entregada. Los buses ($1.500.000) los legaliza mañana</td></tr>
 </tbody>
-<tfoot><tr><td>Total sin Carlos</td><td class="n">$14.891.000</td><td class="n">$0</td><td class="n">$8.963.514</td><td class="n">$5.927.486</td><td></td></tr></tfoot>
+<tfoot><tr><td data-l="" class="tl">Total sin Carlos</td><td data-l="Recibió de NB" class="n">$14.891.000</td><td data-l="Traspasos" class="n">$0</td><td data-l="Gastó" class="n">$8.963.514</td><td data-l="Saldo" class="n">$5.927.486</td><td></td></tr></tfoot>
 </table>
 </div>
 <p class="small">De NB, Mateo recibió el anticipo de tiquetes ($350.000, en octubre) y la caja de arranque ($5.650.000). Además, Iván le pasó $200.000 de su caja: suman en Mateo y restan en Iván, así que no cambian el total ni son gasto. Iván gastó $1.300.000 en tiquetes de coordinación y $260.000 en devolver a Silvana y Natalia lo que pagaron en mercado. Esos $260.000 ya se restaron de los gastos de Mateo para no contarlos dos veces.</p>
 </div>
 </section>
 
-<section class="band" id="disponible" >
-<div class="wrap grid2">
-<div>
-<h2>El disponible está repartido entre la cuenta NB y dos cajas</h2>
-<p>La cuenta de la iglesia conserva lo que no se transfirió el jueves 19. A eso se suman las devoluciones de Iván y Pipe y se resta el reembolso a Mateo.</p>
-<div class="scroll"><table>
-<tbody>
-<tr><td>Misionero después de la misión (en NB)</td><td class="n">$2.400.000</td></tr>
-<tr><td>New Breath se queda en la cuenta</td><td class="n">$5.759.000</td></tr>
-<tr><td>Menos el anticipo de tiquetes de Mateo, que ya había salido</td><td class="n neg">−$350.000</td></tr>
-<tr><td><b>Saldo en la cuenta NB</b></td><td class="n"><b>$7.809.000</b></td></tr>
-<tr><td>Devolución de Iván</td><td class="n">$3.540.000</td></tr>
-<tr><td>Devolución de Pipe</td><td class="n">$2.397.000</td></tr>
-<tr><td>Reembolso a Mateo</td><td class="n neg">−$9.514</td></tr>
-</tbody>
-<tfoot><tr><td>Disponible antes de ofrendas</td><td class="n">$13.736.486</td></tr></tfoot>
-</table></div>
-<p class="small">El anticipo de $350.000 forma parte de los $24.700.000. Como ya se había transferido en octubre, en la caja de arranque esa partida se usó para otros gastos. El saldo de NB es el que indica el documento de transferencias: no se ha verificado directamente, pero no ha salido nada desde el 19 de noviembre.</p>
-</div>
-<div>
-<div class="card"><header>Movimientos por hacer</header><div class="body"><ol class="steps">
+<section class="band" id="movimientos">
+<div class="wrap">
+<h2>Movimientos por hacer</h2>
+<p>Lo que falta mover entre las cajas, la cuenta de NB y las ofrendas para dejar todo en cero.</p>
+<div class="card"><div class="body"><ol class="steps">
 <li><b>Iván devuelve su saldo a NB</b><span>Caja de reposición sin usar</span><em class="n">$3.540.000</em></li>
 <li><b>Pipe devuelve su saldo a NB</b><span>Actividades y cierre</span><em class="n">$2.397.000</em></li>
 <li><b>NB reembolsa a Mateo</b><span>Ya incluye los pagos del 30/11 a Juanfe ($17.200) y los taxis ($30.000)</span><em class="n">$9.514</em></li>
@@ -187,7 +199,6 @@ tr.it td:first-child{color:var(--muted);white-space:nowrap}
 <li><b>Ofrenda a la fundación</b><span>Monto pendiente de confirmar · falta definir si la transfiere Pipe o la iglesia</span><em class="n">$1.000.000*</em></li>
 <li><b>Carlos legaliza los buses de la pre misión</b><span>La ofrenda de $500.000 a las señoras de la cocina ya se entregó; devuelve lo que sobre de los buses</span><em class="n pend">mañana</em></li>
 </ol></div></div>
-</div>
 </div>
 </section>
 
@@ -271,11 +282,9 @@ tr.it td:first-child{color:var(--muted);white-space:nowrap}
 <div class="wrap">
 <h2>Pendientes para dar el cierre por definitivo</h2>
 <ul class="todo">
-<li><b>Carlos:</b> legalizar los buses de la pre misión ($1.500.000) y devolver lo que sobre. La ofrenda de $500.000 a las señoras de la cocina ya se entregó.</li>
-<li><b>Ofrendas:</b> definir cómo se transfieren las tres: hospedaje ($1.000.000), Carlos ($500.000) y fundación ($1.000.000, monto pendiente de confirmar; la transfiere Pipe o la iglesia).</li>
-<li><b>Iván:</b> el recibo de los tiquetes de coordinación ($1.300.000), para comprobarlo con contabilidad.</li>
-<li><b>Mateo:</b> el recibo de los taxis del 30/11 ($30.000) y saber quién pagó el cartón metalizado ($10.500).</li>
-<li><b>Silvana y Natalia:</b> confirmar exactamente qué facturas de mercado pagaron. Los $260.000 están identificados, pero no factura por factura.</li>
+<li><b>Carlos</b>Legalizar los buses de la pre misión ($1.500.000) y devolver lo que sobre. La ofrenda de $500.000 a las señoras de la cocina ya se entregó.</li>
+<li><b>Ofrendas</b>Definir cómo se transfieren las tres: hospedaje ($1.000.000), Carlos ($500.000) y fundación ($1.000.000, monto pendiente de confirmar; la transfiere Pipe o la iglesia).</li>
+<li><b>Iván</b>El recibo de los tiquetes de coordinación ($1.300.000), para comprobarlo con contabilidad.</li>
 </ul>
 </div>
 </section>
