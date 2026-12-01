@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cierre Misión Chocó 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE informe de cierre para líderes y contabilidad, con la identidad de la Misión Chocó 2026
+   IDEA el mismo sistema gráfico de las páginas de la misión: papel, franja de colores, titulares condensados en mayúscula, tarjetas con borde de tinta
+   PICTURE una barra que reparte los $24,7 M: gastado, Carlos, ofrendas y reserva NB
+   COLOUR papel #F2E8DA, tinta #2C2825, teal, naranja, rojo, lima, morado, navy y cian de la misión
+   TYPE Archivo: 62–66% de ancho y peso 900 para titulares y cifras, 112–118% para etiquetas
+   LAYOUT encabezado con pastilla y titular, barra a todo el ancho, fichas de cifras; en móvil todo apilado */
+:root{--paper:#F2E8DA;--ink:#2C2825;--teal:#0E9F9A;--orange:#F6913B;--red:#F74544;--lime:#C2EA1C;--purple:#A51FE6;--navy:#021233;--cyan:#1BC6EA;--muted:#6E655D;--line:rgba(44,40,37,.22);--card:rgba(255,255,255,.5);--display:"Archivo","Arial Narrow",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:60px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--display);font-size:15.5px;line-height:1.45;font-weight:460;overflow-x:clip;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='280' height='280'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .28  0 0 0 0 .2  0 0 0 .5 0'/></filter><rect width='280' height='280' filter='url(%23n)' opacity='.33'/></svg>")}
+.stripe{height:14px;background:linear-gradient(to right,var(--orange) 0 5.5%,var(--red) 5.5% 10.5%,var(--lime) 10.5% 17.5%,var(--purple) 17.5% 23%,var(--navy) 23% 45%,#fff 45% 72%,var(--cyan) 72% 100%)}
+.band{padding:clamp(22px,3.5vw,44px) max(4vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+.pill{display:inline-block;border:1.5px solid var(--ink);border-radius:50%;padding:9px 22px 8px;color:var(--teal);font-weight:800;font-stretch:118%;font-size:13px;letter-spacing:.07em;text-transform:uppercase;line-height:1}
+h1{font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(44px,8.6vw,88px);line-height:.86;margin:14px 0 0;text-wrap:balance}
+.dates{display:inline-block;margin-top:12px;background:var(--teal);color:var(--paper);padding:8px 16px;font-weight:800;font-stretch:118%;font-size:13px;letter-spacing:.07em;text-transform:uppercase}
+h2{font-weight:900;font-stretch:66%;text-transform:uppercase;font-size:clamp(30px,5vw,44px);line-height:.95;margin:0 0 8px;text-wrap:balance}
+h3{font-weight:900;font-stretch:66%;text-transform:uppercase;font-size:24px;line-height:1;margin:26px 0 10px}
+p{margin:0 0 12px;max-width:62em}
+.lead{max-width:50em;font-size:17px;font-weight:600;margin:16px 0 0;line-height:1.38}
+.lead b{white-space:nowrap;font-weight:800}
+a{color:var(--ink);text-decoration-color:var(--teal);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--teal)}
+a:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.alert{display:flex;gap:12px;align-items:flex-start;border:2px solid var(--ink);padding:12px 14px;margin:0 0 20px;background:#fff;font-weight:600;font-size:14.5px;max-width:62em}
+.alert .ic{flex:none;width:28px;height:28px;display:grid;place-items:center;font-weight:900;font-size:17px;color:#fff;background:var(--orange)}
+.nav{position:sticky;top:0;z-index:20;background:var(--paper);display:flex;overflow-x:auto;border-block:2px solid var(--ink);padding:0 max(4vw,16px);scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;font-weight:800;font-stretch:112%;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:13px 14px 11px;border-bottom:5px solid transparent;margin-bottom:-2px}
+.nav a:hover{border-bottom-color:var(--teal);color:var(--ink)}
+.bar{display:flex;height:clamp(78px,10vw,118px);margin:26px 0 0;border:2px solid var(--ink);background:#fff}
+.bar div{display:flex;align-items:flex-end;padding:8px 10px;font-weight:900;font-stretch:66%;text-transform:uppercase;font-size:clamp(15px,2vw,22px);line-height:1;overflow:hidden;border-right:2px solid var(--ink)}
+.bar div:last-child{border-right:0}
+.s1{background:var(--navy);color:var(--paper)}
+.s2{background:repeating-linear-gradient(135deg,var(--purple) 0 7px,#fff 7px 14px)}
+.s2 span{background:#fff;padding:2px 4px}
+.s3{background:var(--orange);color:var(--ink)}
+.s4{background:var(--teal);color:var(--paper)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 0}
+@media(max-width:820px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{border:2px solid var(--ink);background:var(--card);padding:12px 14px}
+.tile .k{display:flex;align-items:center;gap:7px;font-weight:800;font-stretch:118%;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.sw{width:13px;height:13px;flex:none;border:1.5px solid var(--ink)}
+.tile .v{font-weight:900;font-stretch:66%;font-size:clamp(30px,3.6vw,40px);line-height:1;margin-top:8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tile .s{font-size:13px;font-weight:550;margin-top:4px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card{border:2px solid var(--ink);background:var(--card)}
+.card>header{padding:12px 14px;border-bottom:2px solid var(--ink);font-weight:800;font-stretch:112%;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.card .body{padding:4px 14px 12px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:800;font-stretch:112%;font-size:11px;letter-spacing:.07em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding:10px 8px 7px}
+td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th.n{text-align:right}
+tfoot td{border-top:2px solid var(--ink);border-bottom:0;font-weight:900;font-stretch:80%;font-size:17px}
+.neg{color:var(--red);font-weight:700}
+.pend{color:var(--muted);font-style:italic}
+tr.day td{background:var(--ink);color:var(--paper);font-weight:900;font-stretch:66%;text-transform:uppercase;font-size:17px;border-bottom:0;padding:7px 8px}
+tr.day small{font-weight:600;font-stretch:100%;text-transform:none;font-size:12.5px;opacity:.75;margin-left:8px}
+tr.it td:first-child{color:var(--muted);white-space:nowrap}
+.hb{display:grid;grid-template-columns:minmax(9em,15em) minmax(0,1fr) auto 3em;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-weight:650}
+.ht{height:20px;border:1.5px solid var(--ink);background:#fff}
+.ht i{display:block;height:100%;background:var(--teal)}
+.hb:first-child .ht i{background:var(--orange)}
+.hv{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:900;font-stretch:80%;font-size:17px}
+.hp{color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.steps{list-style:none;padding:0;margin:0}
+.steps li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:0}
+.steps li b{font-weight:750}.steps li span{color:var(--muted);font-size:13.5px;grid-column:1}
+.steps .n{grid-row:1/span 2;grid-column:2;font-style:normal;font-weight:900;font-stretch:66%;font-size:24px;line-height:1}
+.steps .n.pend{font-size:16px;font-style:italic}
+.result{background:var(--navy);color:var(--paper)}
+.result h2{color:var(--paper)}
+.result .big{font-weight:900;font-stretch:62%;font-size:clamp(56px,10vw,104px);line-height:.9;color:var(--lime);white-space:nowrap;font-variant-numeric:tabular-nums}
+.result p{color:#cfd6e6;font-weight:600}
+.eq{display:grid;grid-template-columns:minmax(0,1fr) auto;max-width:640px;margin-top:18px;font-size:16px;border:2px solid var(--paper)}
+.eq div{padding:9px 12px;border-bottom:1px solid rgba(242,232,218,.25)}
+.eq .n{font-variant-numeric:tabular-nums;font-weight:700}
+.eq .t{font-weight:900;font-stretch:80%;font-size:19px;border-bottom:0;background:var(--lime);color:var(--navy)}
+.search{display:flex;gap:10px;align-items:center;margin:14px 0 4px;flex-wrap:wrap}
+.search input{font:inherit;font-size:16px;font-weight:600;padding:10px 12px;min-height:44px;border:2px solid var(--ink);background:#fff;color:var(--ink);width:min(100%,360px)}
+.search span{font-size:13.5px;color:var(--muted);font-weight:600}
+.todo{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px}
+.todo li{border:2px solid var(--ink);background:var(--card);padding:12px 14px;font-size:14.5px}
+.todo li b{display:block;font-weight:900;font-stretch:66%;text-transform:uppercase;font-size:20px;line-height:1;margin-bottom:6px}
+.small{font-size:13.5px;color:var(--muted);font-weight:550;margin-top:12px}
+.foot{font-size:13.5px;color:var(--muted);font-weight:550}
+@media(max-width:600px){
+ table{font-size:14px}th,td{padding:6px 4px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--muted);text-align:left;flex:none;font-weight:600}
+ .stack tr.day{padding:0;border:0}.stack tr.day td{display:block;text-align:left;padding:7px 8px}.stack tr.day td::before{content:none}
+ .stack tr.it td:first-child{display:none}
+ .stack tfoot tr{display:flex;justify-content:space-between}
+ .hb{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.ht{grid-column:1/-1;grid-row:2}.hp{display:none}
+ .bar div{padding:6px;font-size:14px}.bar .s2 span,.bar .s3 span{display:none}
+}
+@media print{.nav,.search{display:none}}
+</style>
+</head>
+<body>
+
+<div class="stripe"></div>
+<header class="band">
+<div class="wrap">
+<div class="alert"><span class="ic">!</span><div>Borrador para revisión · Corte 30 de noviembre de 2026 · Falta que el misionero Carlos legalice los buses; lo envía el 1 de diciembre.</div></div>
+<span class="pill">Cierre financiero</span>
+<h1>Misión Chocó 2026<br>Cuentas finales</h1>
+<span class="dates">Quibdó · 24 al 29 de noviembre</span>
+<p class="lead">De los <b>$24.700.000</b> de la misión se gastaron <b>$9.463.514</b> con soporte, incluida la ofrenda de $500.000 a las señoras de la cocina que ya entregó Carlos. Quedan <b>$13.736.486</b> disponibles. Después de las tres ofrendas previstas ($2.500.000, con la de la fundación aún por confirmar), la reserva para New Breath sería de <b>$11.236.486</b>, más lo que le sobre a Carlos de los buses.</p>
+
+<div class="bar" role="img" aria-label="Reparto de los 24,7 millones: 38% gastado, 6% de Carlos pendiente de legalizar, 10% ofrendas previstas y 46% reserva para New Breath">
+ <div class="s1" style="flex:38.31">Gastado 38%</div>
+ <div class="s2" style="flex:6.07"><span>Carlos 6%</span></div>
+ <div class="s3" style="flex:10.12"><span>Ofrendas 10%</span></div>
+ <div class="s4" style="flex:45.49">Reserva NB 46%</div>
+</div>
+<div class="tiles">
+ <div class="tile"><span class="k"><i class="sw" style="background:var(--navy)"></i>Gasto real con soporte</span><div class="v">$9.463.514</div><div class="s">Mateo, Iván, Pipe, Manuela y la ofrenda de cocina de Carlos</div></div>
+ <div class="tile"><span class="k"><i class="sw" style="background:repeating-linear-gradient(135deg,var(--purple) 0 3px,#fff 3px 6px)"></i>Carlos por legalizar</span><div class="v">$1.500.000</div><div class="s">Buses de la pre misión</div></div>
+ <div class="tile"><span class="k"><i class="sw" style="background:var(--orange)"></i>Ofrendas previstas</span><div class="v">$2.500.000</div><div class="s">Fundación ($1.000.000) pendiente de confirmar</div></div>
+ <div class="tile"><span class="k"><i class="sw" style="background:var(--teal)"></i>Reserva estimada NB</span><div class="v">$11.236.486</div><div class="s">Más lo que le sobre a Carlos</div></div>
+</div>
+</div>
+</header>
+
+<nav class="nav" aria-label="Secciones"><a href="#cuentas">Cuentas por persona</a><a href="#disponible">Dónde está el dinero</a><a href="#resultado">Resultado final</a><a href="#categorias">En qué se gastó</a><a href="#facturas">Facturas</a><a href="#otros">Iván, Pipe, Manuela y Carlos</a><a href="#pendientes">Pendientes</a></nav>
+
+<section class="band" id="cuentas">
+<div class="wrap">
+<h2>Cada persona rinde cuentas de lo que recibió</h2>
+<p>Solo se cuentan las transferencias reales y el gasto respaldado con facturas, extractos o movimientos del bolsillo. No se usan las partidas del presupuesto.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Cuenta</th><th class="n">Recibió</th><th class="n">Gastó</th><th class="n">Saldo</th><th>Qué pasa con el saldo</th></tr></thead>
+<tbody>
+<tr><td data-l="Cuenta"><b>Mateo</b></td><td data-l="Recibió" class="n">$6.200.000</td><td data-l="Gastó" class="n">$6.209.514</td><td data-l="Saldo" class="n neg">−$9.514</td><td data-l="Destino">La misión le reembolsa</td></tr>
+<tr><td data-l="Cuenta"><b>Iván</b></td><td data-l="Recibió" class="n">$5.300.000</td><td data-l="Gastó" class="n">$1.560.000</td><td data-l="Saldo" class="n">$3.540.000</td><td data-l="Destino">Lo devuelve a NB</td></tr>
+<tr><td data-l="Cuenta"><b>Pipe</b></td><td data-l="Recibió" class="n">$2.750.000</td><td data-l="Gastó" class="n">$353.000</td><td data-l="Saldo" class="n">$2.397.000</td><td data-l="Destino">Lo devuelve a NB</td></tr>
+<tr><td data-l="Cuenta"><b>Manuela</b></td><td data-l="Recibió" class="n">$841.000</td><td data-l="Gastó" class="n">$841.000</td><td data-l="Saldo" class="n">$0</td><td data-l="Destino">Cerrada</td></tr>
+<tr><td data-l="Cuenta"><b>Carlos</b> (misionero)</td><td data-l="Recibió" class="n">$2.000.000</td><td data-l="Gastó" class="n">$500.000 <span class="pend">+ buses</span></td><td data-l="Saldo" class="n pend">pendiente</td><td data-l="Destino">Ofrenda a las señoras de la cocina ya entregada. Los buses ($1.500.000) los legaliza mañana</td></tr>
+</tbody>
+<tfoot><tr><td>Total sin Carlos</td><td class="n">$15.091.000</td><td class="n">$8.963.514</td><td class="n">$5.927.486</td><td></td></tr></tfoot>
+</table>
+</div>
+<p class="small">Mateo recibió el anticipo de tiquetes ($350.000, en octubre), la caja de arranque ($5.650.000) y $200.000 que le pasó Iván. Ese traspaso aparece como entrada de Mateo y no como gasto de Iván. Iván gastó $1.300.000 en tiquetes de coordinación y $260.000 en devolver a Silvana y Natalia lo que pagaron en mercado. Esos $260.000 ya se restaron de los gastos de Mateo para no contarlos dos veces.</p>
+</div>
+</section>
+
+<section class="band" id="disponible" >
+<div class="wrap grid2">
+<div>
+<h2>El disponible está repartido entre la cuenta NB y dos cajas</h2>
+<p>La cuenta de la iglesia conserva lo que no se transfirió el jueves 19. A eso se suman las devoluciones de Iván y Pipe y se resta el reembolso a Mateo.</p>
+<div class="scroll"><table>
+<tbody>
+<tr><td>Misionero después de la misión (en NB)</td><td class="n">$2.400.000</td></tr>
+<tr><td>New Breath se queda en la cuenta</td><td class="n">$5.759.000</td></tr>
+<tr><td>Menos el anticipo de tiquetes de Mateo, que ya había salido</td><td class="n neg">−$350.000</td></tr>
+<tr><td><b>Saldo en la cuenta NB</b></td><td class="n"><b>$7.809.000</b></td></tr>
+<tr><td>Devolución de Iván</td><td class="n">$3.540.000</td></tr>
+<tr><td>Devolución de Pipe</td><td class="n">$2.397.000</td></tr>
+<tr><td>Reembolso a Mateo</td><td class="n neg">−$9.514</td></tr>
+</tbody>
+<tfoot><tr><td>Disponible antes de ofrendas</td><td class="n">$13.736.486</td></tr></tfoot>
+</table></div>
+<p class="small">El anticipo de $350.000 forma parte de los $24.700.000. Como ya se había transferido en octubre, en la caja de arranque esa partida se usó para otros gastos. El saldo de NB es el que indica el documento de transferencias: no se ha verificado directamente, pero no ha salido nada desde el 19 de noviembre.</p>
+</div>
+<div>
+<div class="card"><header>Movimientos por hacer</header><div class="body"><ol class="steps">
+<li><b>Iván devuelve su saldo a NB</b><span>Caja de reposición sin usar</span><em class="n">$3.540.000</em></li>
+<li><b>Pipe devuelve su saldo a NB</b><span>Actividades y cierre</span><em class="n">$2.397.000</em></li>
+<li><b>NB reembolsa a Mateo</b><span>Ya incluye los pagos del 30/11 a Juanfe ($17.200) y los taxis ($30.000)</span><em class="n">$9.514</em></li>
+<li><b>Ofrenda de hospedaje</b><span>Falta definir cómo se transfiere</span><em class="n">$1.000.000</em></li>
+<li><b>Ofrenda al misionero Carlos</b><span>Falta definir cómo se transfiere</span><em class="n">$500.000</em></li>
+<li><b>Ofrenda a la fundación</b><span>Monto pendiente de confirmar · falta definir si la transfiere Pipe o la iglesia</span><em class="n">$1.000.000*</em></li>
+<li><b>Carlos legaliza los buses de la pre misión</b><span>La ofrenda de $500.000 a las señoras de la cocina ya se entregó; devuelve lo que sobre de los buses</span><em class="n pend">mañana</em></li>
+</ol></div></div>
+</div>
+</div>
+</section>
+
+<section class="band result" id="resultado">
+<div class="wrap">
+<h2>Resultado: reserva estimada para New Breath</h2>
+<div class="big">$11.236.486</div>
+<p>Más lo que le sobre a Carlos de los buses, cuando envíe su cierre. *La ofrenda a la fundación se calcula con $1.000.000, pendiente de confirmar: si cambia, la reserva cambia en la misma cantidad.</p>
+<div class="eq">
+<div>Fondos de la misión</div><div class="n">$24.700.000</div>
+<div>Gasto real con soporte (incluye ofrenda de cocina)</div><div class="n">−$9.463.514</div>
+<div>Carlos: buses pendientes de legalizar</div><div class="n">−$1.500.000</div>
+<div>Ofrenda hospedaje</div><div class="n">−$1.000.000</div>
+<div>Ofrenda al misionero Carlos</div><div class="n">−$500.000</div>
+<div>Ofrenda a la fundación (pendiente de confirmar)</div><div class="n">−$1.000.000*</div>
+<div class="t">Reserva final para NB (estimada)</div><div class="n t">$11.236.486</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="categorias">
+<div class="wrap">
+<h2>La comida se llevó la mitad del gasto</h2>
+<p>Gasto real de Mateo, Iván, Pipe y Manuela por tipo. Total: $8.963.514. No incluye la cuenta de Carlos.</p>
+<div class="hb"><span class="hl">Alimentación</span><span class="ht"><i style="width:100.0%"></i></span><span class="hv">$4.554.140</span><span class="hp">51%</span></div><div class="hb"><span class="hl">Tiquetes y transporte</span><span class="ht"><i style="width:38.1%"></i></span><span class="hv">$1.736.800</span><span class="hp">19%</span></div><div class="hb"><span class="hl">Materiales y actividades</span><span class="ht"><i style="width:26.7%"></i></span><span class="hv">$1.214.800</span><span class="hp">14%</span></div><div class="hb"><span class="hl">Camisetas de la misión</span><span class="ht"><i style="width:18.5%"></i></span><span class="hv">$841.000</span><span class="hp">9%</span></div><div class="hb"><span class="hl">Equipamiento de la base</span><span class="ht"><i style="width:12.8%"></i></span><span class="hv">$582.000</span><span class="hp">6%</span></div><div class="hb"><span class="hl">Costos bancarios</span><span class="ht"><i style="width:0.8%"></i></span><span class="hv">$34.774</span><span class="hp">0%</span></div>
+</div>
+</section>
+
+<section class="band" id="facturas">
+<div class="wrap">
+<h2>Gastos de Mateo: 63 soportes con foto en Drive</h2>
+<p>Haz clic en cualquier concepto para abrir la foto de la factura. Todos los soportes están organizados por fecha en la carpeta <a href="https://drive.google.com/drive/folders/1jRLWFlrneUMCk8rT3t07GyWAQftXnb7b" target="_blank" rel="noopener">Facturas Chocó 2026 (organizado)</a>.</p>
+<div class="search"><input id="q" type="search" placeholder="Buscar: D1, Jairo, camila…" aria-label="Buscar factura"><span id="qc"></span></div>
+<h3>A. Con factura: $6.225.610</h3>
+<div class="scroll"><table class="stack" id="ft">
+<thead><tr><th>Fecha</th><th>Concepto</th><th class="n">Valor</th></tr></thead>
+<tbody><tr class="day"><td colspan="2">15 oct <small>2 soportes</small></td><td class="n">$361.800</td></tr><tr class="it"><td data-l="Fecha">15 oct</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1E1BCk8fqHwwPrZbyKIgh8sxcGQfKcB9z/view" target="_blank" rel="noopener">Tiquete ida Bogotá–Quibdó (Mateo)</a></td><td data-l="Valor" class="n">$182.300</td></tr><tr class="it"><td data-l="Fecha">15 oct</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1bs8CC4orxRtih68-_xWIz1hr2oYipMF1/view" target="_blank" rel="noopener">Tiquete regreso Quibdó–Bogotá (Mateo)</a></td><td data-l="Valor" class="n">$179.500</td></tr><tr class="day"><td colspan="2">19 nov <small>1 soporte</small></td><td class="n">$39.500</td></tr><tr class="it"><td data-l="Fecha">19 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1UEcmEuh5IelAb2KaJPUdd7QloQXRD6UQ/view" target="_blank" rel="noopener">Pinchos y vasos · Dollarcity (David)</a></td><td data-l="Valor" class="n">$39.500</td></tr><tr class="day"><td colspan="2">20 nov <small>4 soportes</small></td><td class="n">$106.300</td></tr><tr class="it"><td data-l="Fecha">20 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1Jfjf2ALdJYQNDBjFtVE_BK2hhPcfmW-3/view" target="_blank" rel="noopener">Ficho y notas adhesivas · El Águila (Lau)</a></td><td data-l="Valor" class="n">$15.000</td></tr><tr class="it"><td data-l="Fecha">20 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1GvYVFStxMPdRBSRu6t18L3-VduEuVxHM/view" target="_blank" rel="noopener">4 sedas poliéster (Lau)</a></td><td data-l="Valor" class="n">$20.000</td></tr><tr class="it"><td data-l="Fecha">20 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1eIP1WsyIZ3BYynqY26dHY6fOYw2ejSqJ/view" target="_blank" rel="noopener">Sobres y rótulos · La 97 (Lau)</a></td><td data-l="Valor" class="n">$6.800</td></tr><tr class="it"><td data-l="Fecha">20 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1euITQH7rkHY2EcBVxyDX42i_U3roVmvt/view" target="_blank" rel="noopener">Chaquirón, hilo y lana · La Pajarraca (Lau)</a></td><td data-l="Valor" class="n">$64.500</td></tr><tr class="day"><td colspan="2">21 nov <small>6 soportes</small></td><td class="n">$501.300</td></tr><tr class="it"><td data-l="Fecha">21 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1LH6atVFwuIQsi544hI5uKk935T2I2rHs/view" target="_blank" rel="noopener">Útiles escolares · Distri Once (Anngie/Samu)</a></td><td data-l="Valor" class="n">$206.300</td></tr><tr class="it"><td data-l="Fecha">21 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1HDarp9v3A577tsx5vXfdzhc95zrYbwej/view" target="_blank" rel="noopener">Cintas · Centrolandia (Anngie/Samu)</a></td><td data-l="Valor" class="n">$13.000</td></tr><tr class="it"><td data-l="Fecha">21 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/13Uf0SN4T3CPqG2HgmcrRMA97WdREH0wF/view" target="_blank" rel="noopener">Set rayuela · Dollarcity (Yeison)</a></td><td data-l="Valor" class="n">$18.000</td></tr><tr class="it"><td data-l="Fecha">21 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1uzPyvc6NGViqilUVj9YPS8gN2Y17LsAn/view" target="_blank" rel="noopener">Globos, ping pong, servilletas · AkiToy (David)</a></td><td data-l="Valor" class="n">$179.500</td></tr><tr class="it"><td data-l="Fecha">21 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/110htybsTD1Z49rY7MVkqldPItHbbu1zU/view" target="_blank" rel="noopener">Cartón metalizado · Real PB</a></td><td data-l="Valor" class="n">$10.500</td></tr><tr class="it"><td data-l="Fecha">21 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1KCh4PYI9xqBIWoHkP2v4KYMxBRRDv2N8/view" target="_blank" rel="noopener">Dulces · Dulcería TikTok (Nata)</a></td><td data-l="Valor" class="n">$74.000</td></tr><tr class="day"><td colspan="2">23 nov <small>2 soportes</small></td><td class="n">$188.100</td></tr><tr class="it"><td data-l="Fecha">23 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1u_JbtLlPownAsD18CJyA4nvtszOqCMF7/view" target="_blank" rel="noopener">Impresiones y sobres · Alameda (Camila)</a></td><td data-l="Valor" class="n">$176.900</td></tr><tr class="it"><td data-l="Fecha">23 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1yhCF4uczEdzMyZNCjAuNrz1Nhqy7N8_m/view" target="_blank" rel="noopener">Kit escolar · Disfenix (Anngie/Samu)</a></td><td data-l="Valor" class="n">$11.200</td></tr><tr class="day"><td colspan="2">24 nov <small>18 soportes</small></td><td class="n">$2.491.780</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1Xmhdu1zvShDZ8jfkd4yPy_VCT9AfDC12/view" target="_blank" rel="noopener">Mercado general y refrigerios · D1</a></td><td data-l="Valor" class="n">$1.365.240</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1hRsSlBFQ7quUS46PNYQH-hnF0V-HinUa/view" target="_blank" rel="noopener">Salchipapa cena equipo avanzada · Burger Velez</a></td><td data-l="Valor" class="n">$371.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1TqY_jHMhh6IYBr5V39tOm8IK_pzBT5R-/view" target="_blank" rel="noopener">Materiales varios · Santacoloma</a></td><td data-l="Valor" class="n">$145.900</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1eL8u58UJi9HlxdpQ3I7jzaVRQkQjMBp0/view" target="_blank" rel="noopener">Limón, papa y tomate</a></td><td data-l="Valor" class="n">$137.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1PHByGjQQ0Qjd2R4chSPufgu7HeDrG9i6/view" target="_blank" rel="noopener">Muslos de pollo · Jairo Arias</a></td><td data-l="Valor" class="n">$92.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/16OPQxXpi4-j5PW-1EGp1TDxPcsaE2xj4/view" target="_blank" rel="noopener">Verduras</a></td><td data-l="Valor" class="n">$82.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1CGZZfCOWHdeiTOxLqw7wVMxFpN6r16b8/view" target="_blank" rel="noopener">Yuca 20 lb</a></td><td data-l="Valor" class="n">$80.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1SAYOb6u-ZMUEL_XZDOJKG3w9L2zB-7vU/view" target="_blank" rel="noopener">Huevos y mantequilla · D1</a></td><td data-l="Valor" class="n">$49.140</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/11v1FQ6_GjHR3Uf8vmf1zV8680Aj-zwWO/view" target="_blank" rel="noopener">Vasos desechables · La Familia</a></td><td data-l="Valor" class="n">$37.200</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1kl7MoZZRJPCyV3TXddzdtCbnc95q5zFj/view" target="_blank" rel="noopener">Tanque 35 L para Suntea</a></td><td data-l="Valor" class="n">$32.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1qkw7XAoXz2f5QmTN3nQdDW0en7g-f3jt/view" target="_blank" rel="noopener">Cartulinas y hojas bond · Darvicrisluz</a></td><td data-l="Valor" class="n">$27.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1wU96UOc8JXWbD_7FW3Rfxv11XyO1ouUA/view" target="_blank" rel="noopener">Agua Brisa · Mercadiario</a></td><td data-l="Valor" class="n">$22.400</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1ww2xtv9yOiKNnNfP8dyfML1E5k68hMkr/view" target="_blank" rel="noopener">Agua y vinagre · D1</a></td><td data-l="Valor" class="n">$13.400</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1oxDd0sW3IihblVNah7NJuxyI9u4WanFa/view" target="_blank" rel="noopener">6 bolas mascota (Daniel)</a></td><td data-l="Valor" class="n">$12.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1rWpVAn7uDBENKgpTDdzX_ehaeSHcXQ-W/view" target="_blank" rel="noopener">Verduras</a></td><td data-l="Valor" class="n">$8.600</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1CaN5QBEfh3BvCcpNP8qg8QyBBMOGXfpc/view" target="_blank" rel="noopener">Carpeta archivo facturas · Varca</a></td><td data-l="Valor" class="n">$8.000</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1FVviXJCZHc5gpTXQrShD7GRCLozTacXO/view" target="_blank" rel="noopener">Toallitas húmedas · D1</a></td><td data-l="Valor" class="n">$7.700</td></tr><tr class="it"><td data-l="Fecha">24 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1aGaopsLS5zEnn_33h2IVxMjWQlHkdRQB/view" target="_blank" rel="noopener">Pastillas Maggi</a></td><td data-l="Valor" class="n">$1.200</td></tr><tr class="day"><td colspan="2">25 nov <small>15 soportes</small></td><td class="n">$1.553.440</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1M4TcmMdQ1nzr-zniEyJIKrxvLmchFY3I/view" target="_blank" rel="noopener">2 ventiladores grandes + 1 de 12&quot; · La Quinta</a></td><td data-l="Valor" class="n">$460.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/19EjCtJAoTcrwTPy06ZOhTFHqwuHWOJNk/view" target="_blank" rel="noopener">Mortadela, agua e insecticida · Mercadiario</a></td><td data-l="Valor" class="n">$323.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1UKdltFEbWEvmYcoR4pKST37eEZXaUTBy/view" target="_blank" rel="noopener">Arepa, cañón de cerdo y res · Jairo Arias</a></td><td data-l="Valor" class="n">$318.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1mGvftbkCXMeWzhARlQ6HH_t802njyTlC/view" target="_blank" rel="noopener">Queso costeño 5 kg · La Neverita</a></td><td data-l="Valor" class="n">$130.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1PHuwNCb71TsQnsydt9DI7_cyNvdiH65v/view" target="_blank" rel="noopener">Huevos 5 panales · Zomac</a></td><td data-l="Valor" class="n">$80.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1JX-usI5b6PAvNaVQLW9sMgFp4zd3dOY3/view" target="_blank" rel="noopener">Desechables</a></td><td data-l="Valor" class="n">$55.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1ZtQZp--P9255CRY6abbmGnqM4JvLRrLd/view" target="_blank" rel="noopener">Agua y piñas · D1</a></td><td data-l="Valor" class="n">$43.440</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1xCT2JCJYGZYvpUqSymxaE9CBPNAdralH/view" target="_blank" rel="noopener">Plátanos</a></td><td data-l="Valor" class="n">$40.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1I3E9Ktpflfs5ZshQ2rKwdwHkAb3q_h77/view" target="_blank" rel="noopener">Papaya y mango</a></td><td data-l="Valor" class="n">$30.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1VLTsz-wmODhXlzd8yd0PKcSBDHkXe5o8/view" target="_blank" rel="noopener">Wafers Capri</a></td><td data-l="Valor" class="n">$22.800</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1O-TVIrsrF9vUvHlaWqA99WOGz8en2YhK/view" target="_blank" rel="noopener">Cosedora, grapas e impresiones · Megamundo</a></td><td data-l="Valor" class="n">$16.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1DJtkfODVA8M1_ANXboMB4gUjCFtEbVwH/view" target="_blank" rel="noopener">Sazonarey, salsa negra y Maggi</a></td><td data-l="Valor" class="n">$10.500</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1NuUvJ_eRzDEbUElbMY180-SZVFt3bfhr/view" target="_blank" rel="noopener">Vinagreta · Palmira</a></td><td data-l="Valor" class="n">$9.700</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1AInzvDMusLOTc72_vUZhGHlAs1NX05rZ/view" target="_blank" rel="noopener">Tijeras y esferos</a></td><td data-l="Valor" class="n">$8.000</td></tr><tr class="it"><td data-l="Fecha">25 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1RL8TnOjYZrU5j6_6MPEalbFUm6lpVe0f/view" target="_blank" rel="noopener">Cinta aislante</a></td><td data-l="Valor" class="n">$7.000</td></tr><tr class="day"><td colspan="2">26 nov <small>3 soportes</small></td><td class="n">$382.700</td></tr><tr class="it"><td data-l="Fecha">26 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/10rU2S0FUJF8ftnf9tvukFqOWOCJw6BJe/view" target="_blank" rel="noopener">Lagarto 8 lb · Alameda Reyes</a></td><td data-l="Valor" class="n">$208.000</td></tr><tr class="it"><td data-l="Fecha">26 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1GP3pKs7p1BryoKDq5Ze038AsxYk8Kt3x/view" target="_blank" rel="noopener">Queso mozzarella · D1</a></td><td data-l="Valor" class="n">$157.500</td></tr><tr class="it"><td data-l="Fecha">26 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1CwyCpWdmCQyQ-zWygVa0SdPuad4stRpi/view" target="_blank" rel="noopener">Cebolla y pimentón · D1 (pagado a Juanfe 30/11)</a></td><td data-l="Valor" class="n">$17.200</td></tr><tr class="day"><td colspan="2">27 nov <small>5 soportes</small></td><td class="n">$338.970</td></tr><tr class="it"><td data-l="Fecha">27 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1BIloskDx9sP7o7qp-3r0v6SJI2gF4A6V/view" target="_blank" rel="noopener">Sobrebarriga y condimentos · Alameda Reyes</a></td><td data-l="Valor" class="n">$161.400</td></tr><tr class="it"><td data-l="Fecha">27 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/15ABC5QYDY-wDasiu0QR3J_HbAbVsMrfA/view" target="_blank" rel="noopener">Pechuga 7,2 kg · Zomac</a></td><td data-l="Valor" class="n">$101.570</td></tr><tr class="it"><td data-l="Fecha">27 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1Vjm3rDt6WNHCP_eOw_bzx7S5BR73zPNN/view" target="_blank" rel="noopener">Ventilador pequeño 10&quot; · La Quinta</a></td><td data-l="Valor" class="n">$45.000</td></tr><tr class="it"><td data-l="Fecha">27 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1y4uGhOTWU-k0RkbhthsVmAwq3EcOOu2k/view" target="_blank" rel="noopener">Granola y cereales · D1</a></td><td data-l="Valor" class="n">$19.500</td></tr><tr class="it"><td data-l="Fecha">27 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1kp7uzBXozmWGoKfVpzKXsa73gC6WDWTK/view" target="_blank" rel="noopener">Verdura</a></td><td data-l="Valor" class="n">$11.500</td></tr><tr class="day"><td colspan="2">28 nov <small>3 soportes</small></td><td class="n">$91.720</td></tr><tr class="it"><td data-l="Fecha">28 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1zOvy-DXFNSNyB-FX3gnbyvbQ52HqsTnQ/view" target="_blank" rel="noopener">Mermelada, maní y queso · D1</a></td><td data-l="Valor" class="n">$74.370</td></tr><tr class="it"><td data-l="Fecha">28 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1zymCbrsoAQZZeTGyu0ThNfNfP3Zun75v/view" target="_blank" rel="noopener">Agua y bebidas · Mercadiario</a></td><td data-l="Valor" class="n">$12.150</td></tr><tr class="it"><td data-l="Fecha">28 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1O6-0zmmScjtxYB3OU5H9BnFeUl7c16OX/view" target="_blank" rel="noopener">Vasos 7 oz · JOW</a></td><td data-l="Valor" class="n">$5.200</td></tr><tr class="day"><td colspan="2">29 nov <small>1 soporte</small></td><td class="n">$98.000</td></tr><tr class="it"><td data-l="Fecha">29 nov</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1_iC3Nou3A0CwZdd8Sq8eUHbCgu1wIHI4/view" target="_blank" rel="noopener">Pollo frito (Nequi)</a></td><td data-l="Valor" class="n">$98.000</td></tr><tr class="day"><td colspan="2">Sin fecha <small>3 soportes</small></td><td class="n">$72.000</td></tr><tr class="it"><td data-l="Fecha">Sin fecha</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1htnefk0lYppvGxp_PYtoKPQWccQktOw0/view" target="_blank" rel="noopener">Cable de instrumento 6 m (etiqueta)</a></td><td data-l="Valor" class="n">$45.000</td></tr><tr class="it"><td data-l="Fecha">Sin fecha</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1C8EJjjBkDf0fte44TwFC1fw1U6Ke5tjL/view" target="_blank" rel="noopener">Compra Mundo Digital</a></td><td data-l="Valor" class="n">$18.400</td></tr><tr class="it"><td data-l="Fecha">Sin fecha</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1i6W1NQP75xq3ZIhHQURcSjtd6TxVaYyV/view" target="_blank" rel="noopener">Dulces · El Tuqueo</a></td><td data-l="Valor" class="n">$8.600</td></tr></tbody>
+<tfoot><tr><td colspan="2">Total con factura</td><td class="n">$6.225.610</td></tr></tfoot>
+</table></div>
+
+<h3>B. Sin factura, con soporte del banco, del bolsillo o en efectivo: $243.904</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Fecha</th><th>Concepto</th><th>Soporte</th><th class="n">Valor</th></tr></thead>
+<tbody><tr><td data-l="Fecha">21/11</td><td data-l="Concepto">3 pelotas de colores (Yeison)</td><td data-l="Soporte">Transferencia en extracto</td><td data-l="Valor" class="n">$15.000</td></tr><tr><td data-l="Fecha">21–23/11</td><td data-l="Concepto">Sobrantes Camila $8.100 y Samu $500</td><td data-l="Soporte">Transferencias en extracto</td><td data-l="Valor" class="n">$8.600</td></tr><tr><td data-l="Fecha">24/11</td><td data-l="Concepto">Taxis aeropuerto x3</td><td data-l="Soporte">Efectivo</td><td data-l="Valor" class="n">$45.000</td></tr><tr><td data-l="Fecha">24/11</td><td data-l="Concepto">Mercado por Nequi</td><td data-l="Soporte">Extracto</td><td data-l="Valor" class="n">$14.200</td></tr><tr><td data-l="Fecha">24–25/11</td><td data-l="Concepto">Comisiones retiros cajero</td><td data-l="Soporte">Extracto</td><td data-l="Valor" class="n">$5.980</td></tr><tr><td data-l="Fecha">26/11</td><td data-l="Concepto">Agua y arroz almuerzo fundación</td><td data-l="Soporte">Efectivo</td><td data-l="Valor" class="n">$19.230</td></tr><tr><td data-l="Fecha">27/11</td><td data-l="Concepto">Plátano para patacón</td><td data-l="Soporte">Efectivo</td><td data-l="Valor" class="n">$40.000</td></tr><tr><td data-l="Fecha">27/11</td><td data-l="Concepto">Granero La Especial</td><td data-l="Soporte">QR en extracto</td><td data-l="Valor" class="n">$7.000</td></tr><tr><td data-l="Fecha">28/11</td><td data-l="Concepto">Gaseosa cena · D1</td><td data-l="Soporte">Extracto</td><td data-l="Valor" class="n">$30.100</td></tr><tr><td data-l="Fecha">19–29/11</td><td data-l="Concepto">4×1000</td><td data-l="Soporte">Extracto</td><td data-l="Valor" class="n">$28.794</td></tr><tr><td data-l="Fecha">30/11</td><td data-l="Concepto">Taxis chicos que viajaron hoy</td><td data-l="Soporte">Bolsillo (pte recibo)</td><td data-l="Valor" class="n">$30.000</td></tr></tbody>
+<tfoot><tr><td colspan="3">Total sin factura</td><td class="n">$243.904</td></tr></tfoot>
+</table></div>
+
+<h3>C. Total de Mateo</h3>
+<div class="scroll"><table>
+<tbody>
+<tr><td>Con factura</td><td class="n">$6.225.610</td></tr>
+<tr><td>Sin factura</td><td class="n">$243.904</td></tr>
+<tr><td>Menos las compras de mercado que pagaron Silvana ($80.000) y Natalia ($180.000), devueltas por Iván</td><td class="n neg">−$260.000</td></tr>
+</tbody>
+<tfoot><tr><td>Total de gastos de Mateo</td><td class="n">$6.209.514</td></tr></tfoot>
+</table></div>
+</div>
+</section>
+
+<section class="band" id="otros" >
+<div class="wrap">
+<h2>Iván, Pipe, Manuela y Carlos</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Cuenta</th><th>Concepto</th><th>Soporte</th><th class="n">Valor</th></tr></thead>
+<tbody>
+<tr><td data-l="Cuenta">Iván</td><td data-l="Concepto">Tiquetes de coordinación</td><td data-l="Soporte" class="pend">Recibo pendiente con contabilidad</td><td data-l="Valor" class="n">$1.300.000</td></tr>
+<tr><td data-l="Cuenta">Iván</td><td data-l="Concepto">Devolución a Silvana por mercado</td><td data-l="Soporte">Reporte de Iván; la factura está entre las de Mateo</td><td data-l="Valor" class="n">$80.000</td></tr>
+<tr><td data-l="Cuenta">Iván</td><td data-l="Concepto">Devolución a Natalia por mercado</td><td data-l="Soporte">Reporte de Iván; la factura está entre las de Mateo</td><td data-l="Valor" class="n">$180.000</td></tr>
+<tr><td data-l="Cuenta">Iván</td><td data-l="Concepto">Traspaso a Mateo (no es gasto)</td><td data-l="Soporte">Extracto de Mateo, 29/11</td><td data-l="Valor" class="n">$200.000</td></tr>
+<tr><td data-l="Cuenta">Pipe</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1f7kJc1kmkBL2WSY5XBxrcpHLOr6v4jGi/view" target="_blank" rel="noopener">Helados · Heladería Makerule, 27 nov</a></td><td data-l="Soporte">Pago QR BBVA</td><td data-l="Valor" class="n">$353.000</td></tr>
+<tr><td data-l="Cuenta">Manuela</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1iS8ixCoFTx8dbdwZbTiPUcx3UlBJr_GS/view" target="_blank" rel="noopener">29 camisetas OV peinado · TShirt Group, 17 nov</a></td><td data-l="Soporte">Factura FBD38804</td><td data-l="Valor" class="n">$580.000</td></tr>
+<tr><td data-l="Cuenta">Manuela</td><td data-l="Concepto"><a href="https://drive.google.com/file/d/1oRgaE60PwhPfV-MxPSQdbQAplbFIQsm8/view" target="_blank" rel="noopener">Estampado de 29 camisetas · D&amp;L Confecciones, 17 nov</a></td><td data-l="Soporte">Recibo 0504</td><td data-l="Valor" class="n">$261.000</td></tr>
+<tr><td data-l="Cuenta">Carlos</td><td data-l="Concepto">Ofrenda a las señoras de la cocina</td><td data-l="Soporte">Entregada (confirmado por Mateo)</td><td data-l="Valor" class="n">$500.000</td></tr>
+<tr><td data-l="Cuenta">Carlos</td><td data-l="Concepto" class="pend">Buses de la pre misión</td><td data-l="Soporte" class="pend">Llega mañana</td><td data-l="Valor" class="n pend">pendiente</td></tr>
+</tbody>
+</table></div>
+</div>
+</section>
+
+<section class="band" id="pendientes">
+<div class="wrap">
+<h2>Pendientes para dar el cierre por definitivo</h2>
+<ul class="todo">
+<li><b>Carlos:</b> legalizar los buses de la pre misión ($1.500.000) y devolver lo que sobre. La ofrenda de $500.000 a las señoras de la cocina ya se entregó.</li>
+<li><b>Ofrendas:</b> definir cómo se transfieren las tres: hospedaje ($1.000.000), Carlos ($500.000) y fundación ($1.000.000, monto pendiente de confirmar; la transfiere Pipe o la iglesia).</li>
+<li><b>Iván:</b> el recibo de los tiquetes de coordinación ($1.300.000), para comprobarlo con contabilidad.</li>
+<li><b>Mateo:</b> el recibo de los taxis del 30/11 ($30.000) y saber quién pagó el cartón metalizado ($10.500).</li>
+<li><b>Silvana y Natalia:</b> confirmar exactamente qué facturas de mercado pagaron. Los $260.000 están identificados, pero no factura por factura.</li>
+</ul>
+</div>
+</section>
+
+<footer class="band foot">
+<div class="wrap">Preparado por Mateo Laverde, coordinador de la misión. Fuentes: documento de transferencias del 19 de noviembre, extracto Bancolombia y bolsillo de Mateo (15 al 30 de noviembre), app de finanzas de la misión, facturas en Drive y reportes de Iván y Pipe.</div>
+</footer>
+<div class="stripe"></div>
+
+<script>
+{
+const q=document.getElementById('q'),qc=document.getElementById('qc'),rows=[...document.querySelectorAll('#ft tr.it')],days=[...document.querySelectorAll('#ft tr.day')];
+const run=()=>{const t=q.value.trim().toLowerCase();let n=0;rows.forEach(r=>{const s=!t||r.textContent.toLowerCase().includes(t);r.hidden=!s;if(s)n++});days.forEach(d=>{let r=d.nextElementSibling,any=false;while(r&&r.classList.contains('it')){if(!r.hidden)any=true;r=r.nextElementSibling}d.hidden=!any});qc.textContent=t?n+' de '+rows.length+' facturas':''};
+q.addEventListener('input',run);
+}
+</script>
+</body>
+</html>
