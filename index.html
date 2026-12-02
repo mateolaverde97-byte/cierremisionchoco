@@ -45,12 +45,14 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset
 .s2 span{background:#fff;padding:2px 4px}
 .s3{background:var(--orange);color:var(--ink)}
 .s4{background:var(--teal);color:var(--paper)}
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 0}
-@media(max-width:820px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.s5{background:var(--lime);color:var(--navy)}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:14px 0 0}
+@media(max-width:1020px){.tiles{grid-template-columns:repeat(6,minmax(0,1fr))}.tile{grid-column:span 2}.tile:nth-child(n+4){grid-column:span 3}}
+@media(max-width:820px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.tile:nth-child(n+4){grid-column:auto}.tiles .tile:last-child{grid-column:1/-1}}
 .tile{border:2px solid var(--ink);background:var(--card);padding:12px 14px}
 .tile .k{display:flex;align-items:center;gap:7px;font-weight:800;font-stretch:118%;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
 .sw{width:13px;height:13px;flex:none;border:1.5px solid var(--ink)}
-.tile .v{font-weight:900;font-stretch:66%;font-size:clamp(30px,3.6vw,40px);line-height:1;margin-top:8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tile .v{font-weight:900;font-stretch:66%;font-size:clamp(24px,2.1vw,32px);line-height:1;margin-top:8px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .tile .s{font-size:13px;font-weight:550;margin-top:4px;color:var(--muted)}
 .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
 @media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
@@ -146,19 +148,21 @@ td,th{overflow-wrap:break-word}
 <span class="pill">Cierre financiero</span>
 <h1>Misión Chocó 2026<br>Cuentas finales</h1>
 <span class="dates">Quibdó · 24 al 29 de noviembre</span>
-<p class="lead">De los <b>$24.700.000</b> de la misión se gastaron <b>$9.512.514</b> con soporte, incluida la ofrenda de $500.000 a las señoras de la cocina que ya entregó Carlos. Quedan <b>$13.687.486</b> disponibles. Después de las tres ofrendas previstas ($2.500.000, con la de la fundación aún por confirmar), la reserva para New Breath sería de <b>$11.187.486</b>, más lo que le sobre a Carlos de los buses.</p>
+<p class="lead">De los <b>$24.700.000</b> de la misión se gastaron <b>$9.512.514</b> con soporte, incluida la ofrenda de $500.000 a las señoras de la cocina que ya entregó Carlos. Quedan <b>$13.687.486</b> disponibles. Después de las tres ofrendas previstas ($2.500.000, con la de la fundación aún por confirmar) y de reservar $500.000 para la cena de cierre, la reserva para New Breath sería de <b>$10.687.486</b>, más lo que le sobre a Carlos de los buses.</p>
 
-<div class="bar" role="img" aria-label="Reparto de los 24,7 millones: 39% gastado, 6% de Carlos pendiente de legalizar, 10% ofrendas previstas y 45% reserva para New Breath">
+<div class="bar" role="img" aria-label="Reparto de los 24,7 millones: 39% gastado, 6% de Carlos pendiente de legalizar, 10% ofrendas previstas, 2% cena de cierre y 43% reserva para New Breath">
  <div class="s1" style="flex:38.51">Gastado 39%</div>
  <div class="s2" style="flex:6.07"><span>6%</span></div>
  <div class="s3" style="flex:10.12"><span>10%</span></div>
- <div class="s4" style="flex:45.29">Reserva NB 45%</div>
+ <div class="s5" style="flex:2.02" title="Cena de cierre: $500.000"></div>
+ <div class="s4" style="flex:43.27">Reserva NB 43%</div>
 </div>
 <div class="tiles">
  <div class="tile"><span class="k"><i class="sw" style="background:var(--navy)"></i>Gasto real con soporte</span><div class="v">$9.512.514</div><div class="s">Mateo, Iván, Pipe, Manuela y la ofrenda de cocina de Carlos</div></div>
  <div class="tile"><span class="k"><i class="sw" style="background:repeating-linear-gradient(135deg,var(--purple) 0 3px,#fff 3px 6px)"></i>Carlos por legalizar</span><div class="v">$1.500.000</div><div class="s">Buses de la pre misión</div></div>
  <div class="tile"><span class="k"><i class="sw" style="background:var(--orange)"></i>Ofrendas previstas</span><div class="v">$2.500.000</div><div class="s">Fundación ($1.000.000) pendiente de confirmar</div></div>
- <div class="tile"><span class="k"><i class="sw" style="background:var(--teal)"></i>Reserva estimada NB</span><div class="v">$11.187.486</div><div class="s">Más lo que le sobre a Carlos</div></div>
+ <div class="tile"><span class="k"><i class="sw" style="background:var(--lime)"></i>Cena de cierre</span><div class="v">$500.000</div><div class="s">Provisión en la caja de Iván</div></div>
+ <div class="tile"><span class="k"><i class="sw" style="background:var(--teal)"></i>Reserva estimada NB</span><div class="v">$10.687.486</div><div class="s">Más lo que le sobre a Carlos</div></div>
 </div>
 </div>
 </header>
@@ -174,7 +178,7 @@ td,th{overflow-wrap:break-word}
 <thead><tr><th>Cuenta</th><th class="n">Recibió de NB</th><th class="n">Traspasos</th><th class="n">Gastó</th><th class="n">Saldo</th><th>Qué pasa con el saldo</th></tr></thead>
 <tbody>
 <tr><td data-l="Cuenta"><b>Mateo</b></td><td data-l="Recibió de NB" class="n">$6.000.000</td><td data-l="Traspasos" class="n">+$200.000</td><td data-l="Gastó" class="n">$6.209.514</td><td data-l="Saldo" class="n neg">−$9.514</td><td data-l="Destino">La misión le reembolsa</td></tr>
-<tr><td data-l="Cuenta"><b>Iván</b></td><td data-l="Recibió de NB" class="n">$5.300.000</td><td data-l="Traspasos" class="n neg">−$200.000</td><td data-l="Gastó" class="n">$1.609.000</td><td data-l="Saldo" class="n">$3.491.000</td><td data-l="Destino">Lo devuelve a NB</td></tr>
+<tr><td data-l="Cuenta"><b>Iván</b></td><td data-l="Recibió de NB" class="n">$5.300.000</td><td data-l="Traspasos" class="n neg">−$200.000</td><td data-l="Gastó" class="n">$1.609.000</td><td data-l="Saldo" class="n">$3.491.000</td><td data-l="Destino">Devuelve $2.991.000 a NB; $500.000 quedan para la cena de cierre</td></tr>
 <tr><td data-l="Cuenta"><b>Pipe</b></td><td data-l="Recibió de NB" class="n">$2.750.000</td><td data-l="Traspasos" class="n">—</td><td data-l="Gastó" class="n">$353.000</td><td data-l="Saldo" class="n">$2.397.000</td><td data-l="Destino">Lo devuelve a NB</td></tr>
 <tr><td data-l="Cuenta"><b>Manuela</b></td><td data-l="Recibió de NB" class="n">$841.000</td><td data-l="Traspasos" class="n">—</td><td data-l="Gastó" class="n">$841.000</td><td data-l="Saldo" class="n">$0</td><td data-l="Destino">Cerrada</td></tr>
 <tr><td data-l="Cuenta"><span><b>Carlos</b> (misionero)</span></td><td data-l="Recibió de NB" class="n">$2.000.000</td><td data-l="Traspasos" class="n">—</td><td data-l="Gastó" class="n"><span>$500.000 <span class="pend">+ buses</span></span></td><td data-l="Saldo" class="n pend">pendiente</td><td data-l="Destino">Ofrenda a las señoras de la cocina ya entregada. Los buses ($1.500.000) los legaliza mañana</td></tr>
@@ -182,7 +186,7 @@ td,th{overflow-wrap:break-word}
 <tfoot><tr><td data-l="" class="tl">Total sin Carlos</td><td data-l="Recibió de NB" class="n">$14.891.000</td><td data-l="Traspasos" class="n">$0</td><td data-l="Gastó" class="n">$9.012.514</td><td data-l="Saldo" class="n">$5.878.486</td><td></td></tr></tfoot>
 </table>
 </div>
-<p class="small">De NB, Mateo recibió el anticipo de tiquetes ($350.000, en octubre) y la caja de arranque ($5.650.000). Además, Iván le pasó $200.000 de su caja: suman en Mateo y restan en Iván, así que no cambian el total ni son gasto. Iván gastó $1.300.000 en tiquetes de coordinación, $260.000 en devolver a Silvana y Natalia lo que pagaron en mercado y $49.000 en pagarle a Lau Hincapie dos compras de materiales. Esos $260.000 ya se restaron de los gastos de Mateo para no contarlos dos veces.</p>
+<p class="small">De NB, Mateo recibió el anticipo de tiquetes ($350.000, en octubre) y la caja de arranque ($5.650.000). Además, Iván le pasó $200.000 de su caja: suman en Mateo y restan en Iván, así que no cambian el total ni son gasto. Iván gastó $1.300.000 en tiquetes de coordinación, $260.000 en devolver a Silvana y Natalia lo que pagaron en mercado y $49.000 en pagarle a Lau Hincapie dos compras de materiales. Esos $260.000 ya se restaron de los gastos de Mateo para no contarlos dos veces. Además, $500.000 del saldo de Iván quedan reservados para la cena de cierre: todavía no son gasto, y lo que sobre de la cena vuelve a NB.</p>
 </div>
 </section>
 
@@ -191,12 +195,13 @@ td,th{overflow-wrap:break-word}
 <h2>Movimientos por hacer</h2>
 <p>Lo que falta mover entre las cajas, la cuenta de NB y las ofrendas para dejar todo en cero.</p>
 <div class="card"><div class="body"><ol class="steps">
-<li><b>Iván devuelve su saldo a NB</b><span>Caja de reposición sin usar</span><em class="n">$3.491.000</em></li>
+<li><b>Iván devuelve su saldo a NB</b><span>Caja de reposición sin usar, menos los $500.000 de la cena de cierre</span><em class="n">$2.991.000</em></li>
 <li><b>Pipe devuelve su saldo a NB</b><span>Actividades y cierre</span><em class="n">$2.397.000</em></li>
 <li><b>NB reembolsa a Mateo</b><span>Ya incluye los pagos del 30/11 a Juanfe ($17.200) y los taxis ($30.000)</span><em class="n">$9.514</em></li>
 <li><b>Ofrenda de hospedaje</b><span>Falta definir cómo se transfiere</span><em class="n">$1.000.000</em></li>
 <li><b>Ofrenda al misionero Carlos</b><span>Falta definir cómo se transfiere</span><em class="n">$500.000</em></li>
 <li><b>Ofrenda a la fundación</b><span>Monto pendiente de confirmar · falta definir si la transfiere Pipe o la iglesia</span><em class="n">$1.000.000*</em></li>
+<li><b>Cena de cierre de la misión</b><span>Iván conserva la provisión, legaliza lo gastado y devuelve lo que sobre</span><em class="n">$500.000</em></li>
 <li><b>Carlos legaliza los buses de la pre misión</b><span>La ofrenda de $500.000 a las señoras de la cocina ya se entregó; devuelve lo que sobre de los buses</span><em class="n pend">mañana</em></li>
 </ol></div></div>
 </div>
@@ -205,7 +210,7 @@ td,th{overflow-wrap:break-word}
 <section class="band result" id="resultado">
 <div class="wrap">
 <h2>Resultado: reserva estimada para New Breath</h2>
-<div class="big">$11.187.486</div>
+<div class="big">$10.687.486</div>
 <p>Más lo que le sobre a Carlos de los buses, cuando envíe su cierre. *La ofrenda a la fundación se calcula con $1.000.000, pendiente de confirmar: si cambia, la reserva cambia en la misma cantidad.</p>
 <div class="eq">
 <div>Fondos de la misión</div><div class="n">$24.700.000</div>
@@ -214,7 +219,8 @@ td,th{overflow-wrap:break-word}
 <div>Ofrenda hospedaje</div><div class="n">−$1.000.000</div>
 <div>Ofrenda al misionero Carlos</div><div class="n">−$500.000</div>
 <div>Ofrenda a la fundación (pendiente de confirmar)</div><div class="n">−$1.000.000*</div>
-<div class="t">Reserva final para NB (estimada)</div><div class="n t">$11.187.486</div>
+<div>Provisión cena de cierre (en la caja de Iván)</div><div class="n">−$500.000</div>
+<div class="t">Reserva final para NB (estimada)</div><div class="n t">$10.687.486</div>
 </div>
 </div>
 </section>
@@ -286,6 +292,7 @@ td,th{overflow-wrap:break-word}
 <ul class="todo">
 <li><b>Carlos</b>Legalizar los buses de la pre misión ($1.500.000) y devolver lo que sobre. La ofrenda de $500.000 a las señoras de la cocina ya se entregó.</li>
 <li><b>Ofrendas</b>Definir cómo se transfieren las tres: hospedaje ($1.000.000), Carlos ($500.000) y fundación ($1.000.000, monto pendiente de confirmar; la transfiere Pipe o la iglesia).</li>
+<li><b>Cena de cierre</b>Legalizar el gasto real de la cena con sus soportes. Lo que sobre de los $500.000 vuelve a la cuenta de NB.</li>
 <li><b>Iván</b>El recibo de los tiquetes de coordinación ($1.300.000), para comprobarlo con contabilidad.</li>
 </ul>
 </div>
